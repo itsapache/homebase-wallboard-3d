@@ -47,3 +47,65 @@ These links open the model in [Online 3D Viewer](https://3dviewer.net) in any br
 - 0.2 mm layers, 4 walls, 20-25% infill, seams on the back.
 
 **Measure the panel before printing.** The files assume 355.1 x 210.1 x 5.84 mm, and the thickness and port/button positions are unverified.
+
+
+---
+
+# Countertop stand option: countertop-stand-v1-fixed
+
+A printable countertop stand for the same v4-fixed wallboard. It uses the same 45-degree French cleat as the wall plate, so the wallboard drops on and lifts off the same way, with no change to the housing. The screen tilts 19 degrees back, and the bottom edge sits 24 mm above the counter so cords can pass and spills stay clear. The base is 220 x 370 mm, split into front and rear halves that lock together with a sliding dovetail key.
+
+**Ballast is required.** Put at least 1.2 kg of steel in the base pockets: at least 0.70 kg in the two front pockets and at least 0.50 kg in the two rear pockets (steel flat bar, large washers, or bolts). Pack it so it cannot rattle. Without ballast, a firm sideways push at the top edge of the screen can tip the stand.
+
+**Hardware:** 2x M3x8 socket-head screws and 2x M3 brass heat-set inserts (spine to base). Optional felt or non-slip pads can be stuck on the flat underside.
+
+## Open the stand in 3D (no download)
+
+**Reference models**
+
+- [Wallboard on stand, assembled (.glb, colored)](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/countertop-stand-v1-fixed/reference/wallboard-v4-stand-assembled.glb)
+- [Wallboard on stand, exploded (.glb, colored)](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/countertop-stand-v1-fixed/reference/wallboard-v4-stand-exploded.glb)
+- [Stand only, assembled (.glb, colored)](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/countertop-stand-v1-fixed/reference/stand-only-reference.glb)
+- [Wallboard on stand, assembled (.stl)](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/countertop-stand-v1-fixed/reference/wallboard-v4-stand-assembled.stl)
+- [Wallboard on stand, exploded (.stl)](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/countertop-stand-v1-fixed/reference/wallboard-v4-stand-exploded.stl)
+- [Stand only, assembled (.stl)](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/countertop-stand-v1-fixed/reference/stand-only-reference.stl)
+
+**Printable parts**
+
+- [stand-spine.stl](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/countertop-stand-v1-fixed/stls/stand-spine.stl), spine with the cleat, printed on its side
+- [stand-base-front.stl](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/countertop-stand-v1-fixed/stls/stand-base-front.stl), front base half with two ballast pockets
+- [stand-base-rear.stl](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/countertop-stand-v1-fixed/stls/stand-base-rear.stl), rear base half with two ballast pockets and the cable exit
+- [base-joint-key.stl](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/countertop-stand-v1-fixed/stls/base-joint-key.stl), sliding dovetail key that locks the base halves
+- [ballast-lids-front.stl](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/countertop-stand-v1-fixed/stls/ballast-lids-front.stl), two flush lids for the front pockets
+- [ballast-lids-rear.stl](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/countertop-stand-v1-fixed/stls/ballast-lids-rear.stl), two flush lids for the rear pockets
+
+**Test coupons (print these first)**
+
+- [coupon-spine-foot-joint.stl](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/countertop-stand-v1-fixed/stls/coupon-spine-foot-joint.stl), spine foot dovetail and base socket fit
+- [coupon-base-joint.stl](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/countertop-stand-v1-fixed/stls/coupon-base-joint.stl), base joint and dovetail key fit
+
+## Stand renders
+
+| Front 3/4 | Side profile |
+|---|---|
+| ![Stand front 3/4 view](countertop-stand-v1-fixed/renders/stand-front-3-4.png) | ![Stand side profile](countertop-stand-v1-fixed/renders/stand-side-profile.png) |
+
+| Rear 3/4 | Exploded |
+|---|---|
+| ![Stand rear 3/4 view](countertop-stand-v1-fixed/renders/stand-rear-3-4.png) | ![Stand exploded view](countertop-stand-v1-fixed/renders/stand-exploded.png) |
+
+## Stand files
+
+- `countertop-stand-v1-fixed/reference/`: assembled, exploded, and stand-only reference models (.glb colored, .stl)
+- `countertop-stand-v1-fixed/stls/`: 6 printable parts and 2 fit-check coupons, already in print orientation
+- `countertop-stand-v1-fixed/renders/`: 1080p preview images
+- `countertop-stand-v1-fixed/README.txt`: full print settings, plate layout, and assembly steps
+
+## Stand print settings (eSUN PETG Basic Solid White, Bambu Lab P1S)
+
+- Dry the spool at 60 C for more than 8 h first, and keep it dry in the AMS.
+- Start from the Bambu Studio Generic PETG preset. Nozzle 250 C, textured PEI bed 75 C, max volumetric speed 12 mm3/s until the spool is flow-calibrated.
+- 0.20 mm layers, 0.42 mm line width, 4 walls, 25% gyroid (40% on the base halves adds a little margin).
+- Part fan 0% for layers 1-3, then 30-50%, and 80-100% on overhangs and bridges. Aux fan 0%. Front door closed, top glass cracked about 10 mm.
+- 5 mm brim on the spine, both base halves, and the key. Glue stick on the textured PEI as a release layer, and let the bed cool below 35 C before removing parts. No supports. Seam aligned, on the back.
+- Keep every part and its brim at least 10 mm clear of the front-left cutter exclusion zone; shift the 220 mm base halves toward the back-right.
