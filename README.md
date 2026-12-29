@@ -109,3 +109,72 @@ A printable countertop stand for the same v4-fixed wallboard. It uses the same 4
 - Part fan 0% for layers 1-3, then 30-50%, and 80-100% on overhangs and bridges. Aux fan 0%. Front door closed, top glass cracked about 10 mm.
 - 5 mm brim on the spine, both base halves, and the key. Glue stick on the textured PEI as a release layer, and let the bed cool below 35 C before removing parts. No supports. Seam aligned, on the back.
 - Keep every part and its brim at least 10 mm clear of the front-left cutter exclusion zone; shift the 220 mm base halves toward the back-right.
+
+---
+
+# Curved ribbon stand option: ribbon-stand-v1-fixed
+
+A printable countertop stand for the same v4-fixed wallboard, shaped as one curved ribbon with the long rear heel that Dylan chose. Reviewed and fixed for printing by Caliper. It uses the same 45-degree French cleat, tilts the screen 19 degrees back, and keeps the bottom edge 24 mm above the counter. The stand is 300 mm wide, 352 mm deep, and 184.5 mm high.
+
+**Ballast is mandatory.** Put 1.10 kg of steel in the two front pockets, 0.55 kg in each, and pack it so it cannot rattle.
+
+**Print the three coupons first** and check the fits before printing the full parts.
+
+**Hardware:** 4x M3x8 socket-head screws and 4x M3 heat-set inserts (5.7 mm long, 4.0 mm pilot nominal). Optional felt pads can be stuck on the flat underside.
+
+## Open the ribbon stand in 3D (no download)
+
+**Reference models**
+
+- [Wallboard on ribbon stand, assembled (.glb, colored)](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/ribbon-stand-v1-fixed/reference/wallboard-on-ribbon-assembled.glb)
+- [Wallboard on ribbon stand, exploded (.glb, colored)](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/ribbon-stand-v1-fixed/reference/ribbon-exploded.glb)
+- [Ribbon stand only, assembled (.glb, colored)](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/ribbon-stand-v1-fixed/reference/ribbon-stand-only.glb)
+- [Wallboard on ribbon stand, assembled (.stl)](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/ribbon-stand-v1-fixed/reference/wallboard-on-ribbon-assembled.stl)
+- [Wallboard on ribbon stand, exploded (.stl)](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/ribbon-stand-v1-fixed/reference/ribbon-exploded.stl)
+- [Ribbon stand only, assembled (.stl)](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/ribbon-stand-v1-fixed/reference/ribbon-stand-only.stl)
+
+**Printable parts**
+
+- [ribbon-core.stl](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/ribbon-stand-v1-fixed/stls/ribbon-core.stl), center of the curved ribbon, with the cleat, printed on its side
+- [ribbon-cheek-left.stl](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/ribbon-stand-v1-fixed/stls/ribbon-cheek-left.stl), left side of the ribbon, printed on its inner face
+- [ribbon-cheek-right.stl](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/ribbon-stand-v1-fixed/stls/ribbon-cheek-right.stl), right side of the ribbon, printed on its inner face
+- [base-front-left.stl](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/ribbon-stand-v1-fixed/stls/base-front-left.stl), front left base with a ballast pocket
+- [base-front-right.stl](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/ribbon-stand-v1-fixed/stls/base-front-right.stl), front right base with a ballast pocket
+- [base-rear-left.stl](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/ribbon-stand-v1-fixed/stls/base-rear-left.stl), rear left base with half of the long heel
+- [base-rear-right.stl](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/ribbon-stand-v1-fixed/stls/base-rear-right.stl), rear right base with half of the long heel
+- [key-front.stl](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/ribbon-stand-v1-fixed/stls/key-front.stl), dovetail key joining the two front base halves
+- [key-rear.stl](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/ribbon-stand-v1-fixed/stls/key-rear.stl), dovetail key joining the two rear base halves
+- [ballast-lid-left.stl](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/ribbon-stand-v1-fixed/stls/ballast-lid-left.stl), flush lid for the left ballast pocket
+- [ballast-lid-right.stl](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/ribbon-stand-v1-fixed/stls/ballast-lid-right.stl), flush lid for the right ballast pocket
+
+**Test coupons (print these first)**
+
+- [coupon-base-joint.stl](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/ribbon-stand-v1-fixed/stls/coupon-base-joint.stl), left/right base joint and dovetail key fit
+- [coupon-cleat-engagement.stl](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/ribbon-stand-v1-fixed/stls/coupon-cleat-engagement.stl), cleat engagement fit
+- [coupon-insert-boss.stl](https://3dviewer.net/#model=https://raw.githubusercontent.com/itsapache/homebase-wallboard-3d/main/ribbon-stand-v1-fixed/stls/coupon-insert-boss.stl), M3 insert hole and screw clearance fit
+
+## Ribbon stand renders
+
+| Front 3/4 | Side profile |
+|---|---|
+| ![Ribbon stand front 3/4 view](ribbon-stand-v1-fixed/renders/front-3-4.png) | ![Ribbon stand side profile](ribbon-stand-v1-fixed/renders/side-profile.png) |
+
+| Rear 3/4 | Exploded |
+|---|---|
+| ![Ribbon stand rear 3/4 view](ribbon-stand-v1-fixed/renders/rear-3-4.png) | ![Ribbon stand exploded view](ribbon-stand-v1-fixed/renders/exploded.png) |
+
+## Ribbon stand files
+
+- `ribbon-stand-v1-fixed/reference/`: assembled, exploded, and stand-only reference models (.glb colored, .stl)
+- `ribbon-stand-v1-fixed/stls/`: 11 printable parts and 3 fit-check coupons, already in print orientation
+- `ribbon-stand-v1-fixed/renders/`: 1080p preview images
+- `ribbon-stand-v1-fixed/README.txt`: full print settings, plate layout, and assembly steps
+
+## Ribbon stand print settings (eSUN PETG Basic Solid White, Bambu Lab P1S)
+
+Use the same eSUN PETG baseline as the countertop stand above, with these settings for the ribbon stand:
+
+- Front base halves: supports under the tenon undersides only (each area is 252 mm2, 3.25 mm above the bed).
+- All base halves: 5 mm brim with a 0.15 mm gap. The key slot roofs are bridges of about 16 mm; use 80-100% fan on bridges.
+- Keys: 6 walls and 40% gyroid.
+- Print across 8 plates, starting with the three coupons; see the [README](ribbon-stand-v1-fixed/README.txt).
